@@ -14,13 +14,13 @@ repos:
     hooks:
       - id: ty
         name: ty
-        entry: ty check src
+        entry: uv run ty check src
         language: system
         pass_filenames: false
         always_run: true
       - id: pytest
         name: pytest
-        entry: pytest tests/ -v
+        entry: uv run pytest tests/ -v
         language: system
         pass_filenames: false
         always_run: true

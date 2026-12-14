@@ -70,6 +70,7 @@ ignore = [
     "D102",     # Missing docstring in public method
     "D103",     # Missing docstring in public function
     "D104",     # Missing docstring in public package
+    "D105",     # Missing docstring in magic method
     "D107",     # Missing docstring in __init__
     "D203",     # 1 blank line required before class docstring
     "D206",     # Docstring should be indented with spaces, not tabs
