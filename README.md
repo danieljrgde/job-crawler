@@ -18,8 +18,8 @@ from job_crawler import crawl
 
 jobs = asyncio.run(crawl())  # {company slug: [Job, ...]}
 for slug, company_jobs in jobs.items():
-    for job in company_jobs:
-        print(slug, job)
+	for job in company_jobs:
+		print(slug, job)
 ```
 
 Companies whose board fails are logged and left out of the result.
