@@ -1,0 +1,7 @@
+name = "Benchling"
+website = "https://www.benchling.com/"
+gics = "health-care-technology"
+
+[board]
+ats = "ashby"
+slug = "benchling"

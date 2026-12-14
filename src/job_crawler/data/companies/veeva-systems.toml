@@ -1,0 +1,7 @@
+name = "Veeva Systems"
+website = "https://www.veeva.com/"
+gics = "health-care-technology"
+
+[board]
+ats = "lever"
+slug = "veeva"

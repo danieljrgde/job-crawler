@@ -1,0 +1,7 @@
+name = "KKR"
+website = "https://www.kkr.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "stage"

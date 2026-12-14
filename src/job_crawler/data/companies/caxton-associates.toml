@@ -1,0 +1,7 @@
+name = "Caxton Associates"
+website = "https://www.caxton.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "workable"
+slug = "caxton"

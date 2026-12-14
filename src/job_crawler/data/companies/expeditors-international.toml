@@ -1,0 +1,7 @@
+name = "Expeditors International"
+website = "https://www.expeditors.com/"
+gics = "air-freight-logistics"
+
+[board]
+ats = "smartrecruiters"
+slug = "Expeditors"

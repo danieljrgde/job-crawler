@@ -1,0 +1,7 @@
+name = "AppLovin"
+website = "https://www.applovin.com/"
+gics = "application-software"
+
+[board]
+ats = "greenhouse"
+board_token = "applovin"

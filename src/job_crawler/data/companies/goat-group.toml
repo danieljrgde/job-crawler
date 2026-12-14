@@ -1,0 +1,7 @@
+name = "GOAT Group"
+website = "https://www.goatgroup.com/"
+gics = "broadline-retail"
+
+[board]
+ats = "greenhouse"
+board_token = "goatgroup"

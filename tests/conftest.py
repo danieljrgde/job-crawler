@@ -1,15 +1,11 @@
 import asyncio
-import sys
-from pathlib import Path
 
 import aiohttp
 import pytest
 
-from job_crawler.company import get_companies
+from job_crawler import get_companies
 
-sys.path.insert(0, str(Path(__file__).parent.parent))
-
-COMPANIES = get_companies()
+COMPANIES = list(get_companies().values())
 
 
 @pytest.fixture(scope="session")
@@ -23,7 +19,7 @@ def event_loop():
 async def jobs_cache():
 	async with aiohttp.ClientSession() as session:
 		results = await asyncio.gather(
-			*[company.board.get_jobs(session) for company in COMPANIES],
+			*[company.board.fetch_jobs(session) for company in COMPANIES],
 			return_exceptions=True,
 		)
-	return {company.name: result for company, result in zip(COMPANIES, results, strict=False)}
+	return {company.slug: result for company, result in zip(COMPANIES, results, strict=False)}

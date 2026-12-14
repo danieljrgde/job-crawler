@@ -1,0 +1,7 @@
+name = "Meesho"
+website = "https://www.meesho.com/"
+gics = "broadline-retail"
+
+[board]
+ats = "lever"
+slug = "meesho"

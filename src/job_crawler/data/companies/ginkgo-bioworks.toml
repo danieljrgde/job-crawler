@@ -1,0 +1,7 @@
+name = "Ginkgo Bioworks"
+website = "https://www.ginkgobioworks.com/"
+gics = "life-sciences-tools-services"
+
+[board]
+ats = "greenhouse"
+board_token = "ginkgobioworks"

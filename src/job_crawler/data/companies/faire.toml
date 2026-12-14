@@ -1,0 +1,7 @@
+name = "Faire"
+website = "https://www.faire.com/"
+gics = "broadline-retail"
+
+[board]
+ats = "greenhouse"
+board_token = "faire"

@@ -1,0 +1,7 @@
+name = "Wynn Resorts"
+website = "https://www.wynnresorts.com/"
+gics = "casinos-gaming"
+
+[board]
+ats = "smartrecruiters"
+slug = "WynnResorts"

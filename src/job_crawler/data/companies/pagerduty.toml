@@ -1,0 +1,7 @@
+name = "PagerDuty"
+website = "https://www.pagerduty.com/"
+gics = "application-software"
+
+[board]
+ats = "greenhouse"
+board_token = "pagerduty"

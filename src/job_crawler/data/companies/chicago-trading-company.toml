@@ -1,0 +1,7 @@
+name = "Chicago Trading Company"
+website = "https://www.chicagotrading.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "chicagotrading"

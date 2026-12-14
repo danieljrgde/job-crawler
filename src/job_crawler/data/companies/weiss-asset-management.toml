@@ -1,0 +1,7 @@
+name = "Weiss Asset Management"
+website = "https://www.weissasset.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "weissassetmanagement"

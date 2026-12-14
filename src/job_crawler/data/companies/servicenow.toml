@@ -1,0 +1,7 @@
+name = "ServiceNow"
+website = "https://www.servicenow.com/"
+gics = "systems-software"
+
+[board]
+ats = "smartrecruiters"
+slug = "ServiceNow"

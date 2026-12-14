@@ -1,0 +1,7 @@
+name = "Mixpanel"
+website = "https://www.mixpanel.com/"
+gics = "application-software"
+
+[board]
+ats = "greenhouse"
+board_token = "mixpanel"

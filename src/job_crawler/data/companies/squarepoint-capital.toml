@@ -1,0 +1,7 @@
+name = "Squarepoint Capital"
+website = "https://www.squarepoint-capital.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "squarepointcapital"

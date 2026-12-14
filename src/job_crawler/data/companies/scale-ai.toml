@@ -1,0 +1,7 @@
+name = "Scale AI"
+website = "https://www.scale.com/"
+gics = "application-software"
+
+[board]
+ats = "greenhouse"
+board_token = "scaleai"

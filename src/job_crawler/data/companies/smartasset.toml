@@ -1,0 +1,7 @@
+name = "SmartAsset"
+website = "https://www.smartasset.com/"
+gics = "interactive-media-services"
+
+[board]
+ats = "greenhouse"
+board_token = "smartasset"

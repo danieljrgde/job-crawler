@@ -1,0 +1,7 @@
+name = "Arista Networks"
+website = "https://www.arista.com/"
+gics = "communications-equipment"
+
+[board]
+ats = "smartrecruiters"
+slug = "AristaNetworks"

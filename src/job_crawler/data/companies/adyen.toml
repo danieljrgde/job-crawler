@@ -1,0 +1,7 @@
+name = "Adyen"
+website = "https://www.adyen.com/"
+gics = "transaction-payment-processing-services"
+
+[board]
+ats = "greenhouse"
+board_token = "adyen"

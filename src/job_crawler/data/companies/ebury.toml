@@ -1,0 +1,7 @@
+name = "Ebury"
+website = "https://ebury.com/"
+gics = "specialized-finance"
+
+[board]
+ats = "greenhouse"
+board_token = "ebury"

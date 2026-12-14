@@ -1,0 +1,7 @@
+name = "Amplitude"
+website = "https://www.amplitude.com/"
+gics = "application-software"
+
+[board]
+ats = "ashby"
+slug = "amplitude"

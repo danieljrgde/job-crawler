@@ -1,0 +1,7 @@
+name = "Rigetti Computing"
+website = "https://www.rigetti.com/"
+gics = "technology-hardware-storage-peripherals"
+
+[board]
+ats = "lever"
+slug = "rigetti"

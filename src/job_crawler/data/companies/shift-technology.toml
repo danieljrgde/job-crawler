@@ -1,0 +1,7 @@
+name = "Shift Technology"
+website = "https://www.shift-technology.com/"
+gics = "application-software"
+
+[board]
+ats = "greenhouse"
+board_token = "shifttechnology"

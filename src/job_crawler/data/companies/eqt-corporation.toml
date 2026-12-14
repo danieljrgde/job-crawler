@@ -1,0 +1,7 @@
+name = "EQT Corporation"
+website = "https://www.eqt.com/"
+gics = "oil-gas-exploration-production"
+
+[board]
+ats = "greenhouse"
+board_token = "eqtcorporation"

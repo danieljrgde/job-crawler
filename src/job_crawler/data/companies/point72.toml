@@ -1,0 +1,7 @@
+name = "Point72"
+website = "https://point72.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "point72"

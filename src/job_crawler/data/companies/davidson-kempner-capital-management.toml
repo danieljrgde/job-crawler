@@ -1,0 +1,7 @@
+name = "Davidson Kempner Capital Management"
+website = "https://www.davidsonkempner.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "1456754456yhgbhfg"

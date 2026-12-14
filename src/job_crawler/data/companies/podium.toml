@@ -1,0 +1,7 @@
+name = "Podium"
+website = "https://www.podium.com/"
+gics = "application-software"
+
+[board]
+ats = "greenhouse"
+board_token = "podium81"

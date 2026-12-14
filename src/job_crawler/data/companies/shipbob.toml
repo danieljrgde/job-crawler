@@ -1,0 +1,7 @@
+name = "ShipBob"
+website = "https://www.shipbob.com/"
+gics = "air-freight-logistics"
+
+[board]
+ats = "greenhouse"
+board_token = "shipbobinc"

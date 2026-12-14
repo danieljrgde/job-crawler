@@ -1,0 +1,7 @@
+name = "XTX Markets"
+website = "https://www.xtxmarkets.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "xtxmarketstechnologies"

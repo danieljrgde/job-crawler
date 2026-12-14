@@ -1,0 +1,7 @@
+name = "Eurofins Scientific"
+website = "https://www.eurofins.com/"
+gics = "life-sciences-tools-services"
+
+[board]
+ats = "smartrecruiters"
+slug = "Eurofins"

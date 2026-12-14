@@ -1,0 +1,7 @@
+name = "Flock Safety"
+website = "https://www.flocksafety.com/"
+gics = "electronic-equipment-instruments"
+
+[board]
+ats = "ashby"
+slug = "Flock%20Safety"

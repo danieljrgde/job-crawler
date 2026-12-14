@@ -1,0 +1,7 @@
+name = "Marshall Wace"
+website = "https://www.mwam.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "mw-tech-grad"

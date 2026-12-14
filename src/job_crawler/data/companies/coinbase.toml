@@ -1,0 +1,7 @@
+name = "Coinbase"
+website = "https://www.coinbase.com/"
+gics = "financial-exchanges-data"
+
+[board]
+ats = "greenhouse"
+board_token = "coinbase"

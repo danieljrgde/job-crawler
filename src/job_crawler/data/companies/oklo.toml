@@ -1,0 +1,7 @@
+name = "Oklo"
+website = "https://www.oklo.com/"
+gics = "electric-utilities"
+
+[board]
+ats = "greenhouse"
+board_token = "oklo"

@@ -1,0 +1,7 @@
+name = "GSA Capital"
+website = "https://www.gsacapital.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "gsacapital"

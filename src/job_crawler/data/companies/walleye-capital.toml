@@ -1,0 +1,7 @@
+name = "Walleye Capital"
+website = "https://www.walleyecapital.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "walleyecapital-external-fulltime"

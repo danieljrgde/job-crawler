@@ -1,0 +1,7 @@
+name = "Odeko"
+website = "https://www.odeko.com/"
+gics = "food-distributors"
+
+[board]
+ats = "greenhouse"
+board_token = "odeko"

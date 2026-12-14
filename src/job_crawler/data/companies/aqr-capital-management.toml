@@ -1,0 +1,7 @@
+name = "AQR Capital Management"
+website = "https://www.aqr.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "aqr"

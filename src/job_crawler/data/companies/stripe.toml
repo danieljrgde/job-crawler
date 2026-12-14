@@ -1,0 +1,7 @@
+name = "Stripe"
+website = "https://stripe.com/"
+gics = "transaction-payment-processing-services"
+
+[board]
+ats = "greenhouse"
+board_token = "stripe"

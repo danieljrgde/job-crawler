@@ -1,0 +1,7 @@
+name = "Magnetar Capital"
+website = "https://www.magnetar.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "magnetar"

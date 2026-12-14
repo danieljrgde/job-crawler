@@ -1,0 +1,7 @@
+name = "Virtu Financial"
+website = "https://www.virtu.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "virtu"

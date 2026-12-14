@@ -1,0 +1,7 @@
+name = "Intuitive Surgical"
+website = "https://www.intuitive.com/"
+gics = "health-care-equipment"
+
+[board]
+ats = "smartrecruiters"
+slug = "Intuitive"

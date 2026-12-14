@@ -1,0 +1,7 @@
+name = "Palantir Technologies"
+website = "https://www.palantir.com/"
+gics = "application-software"
+
+[board]
+ats = "lever"
+slug = "palantir"

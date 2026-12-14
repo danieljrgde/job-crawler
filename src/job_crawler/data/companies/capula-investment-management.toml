@@ -1,0 +1,7 @@
+name = "Capula Investment Management"
+website = "https://www.capulaglobal.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "workable"
+slug = "capula-investment-management-ltd"

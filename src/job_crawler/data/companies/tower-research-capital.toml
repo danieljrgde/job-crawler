@@ -1,0 +1,7 @@
+name = "Tower Research Capital"
+website = "https://tower-research.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "towerresearchcapital"

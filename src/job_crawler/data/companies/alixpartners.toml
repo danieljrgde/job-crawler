@@ -1,0 +1,7 @@
+name = "AlixPartners"
+website = "https://www.alixpartners.com/"
+gics = "research-consulting-services"
+
+[board]
+ats = "greenhouse"
+board_token = "alixpartners"

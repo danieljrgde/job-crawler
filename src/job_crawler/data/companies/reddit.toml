@@ -1,0 +1,7 @@
+name = "Reddit"
+website = "https://www.redditinc.com/"
+gics = "interactive-media-services"
+
+[board]
+ats = "greenhouse"
+board_token = "reddit"

@@ -1,0 +1,7 @@
+name = "N26"
+website = "https://n26.com/"
+gics = "diversified-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "n26"

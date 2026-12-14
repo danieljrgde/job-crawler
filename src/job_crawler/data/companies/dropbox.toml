@@ -1,0 +1,7 @@
+name = "Dropbox"
+website = "https://www.dropbox.com/"
+gics = "application-software"
+
+[board]
+ats = "greenhouse"
+board_token = "dropbox"

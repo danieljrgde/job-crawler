@@ -1,0 +1,7 @@
+name = "Groww"
+website = "https://www.groww.in/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "groww"

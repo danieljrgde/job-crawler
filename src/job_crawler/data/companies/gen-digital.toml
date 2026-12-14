@@ -1,0 +1,7 @@
+name = "Gen Digital"
+website = "https://www.gendigital.com/"
+gics = "systems-software"
+
+[board]
+ats = "ashby"
+slug = "gen-digital"

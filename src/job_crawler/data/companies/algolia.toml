@@ -1,0 +1,7 @@
+name = "Algolia"
+website = "https://www.algolia.com/"
+gics = "application-software"
+
+[board]
+ats = "greenhouse"
+board_token = "algolia"

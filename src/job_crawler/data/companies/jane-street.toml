@@ -1,0 +1,7 @@
+name = "Jane Street"
+website = "https://www.janestreet.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "janestreet"

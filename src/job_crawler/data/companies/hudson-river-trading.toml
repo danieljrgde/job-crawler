@@ -1,0 +1,7 @@
+name = "Hudson River Trading"
+website = "https://www.hudsonrivertrading.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "wehrtyou"

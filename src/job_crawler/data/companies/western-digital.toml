@@ -1,0 +1,7 @@
+name = "Western Digital"
+website = "https://www.westerndigital.com/"
+gics = "technology-hardware-storage-peripherals"
+
+[board]
+ats = "smartrecruiters"
+slug = "WesternDigital"

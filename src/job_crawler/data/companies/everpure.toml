@@ -1,0 +1,7 @@
+name = "Everpure"
+website = "https://www.everpuredata.com/"
+gics = "technology-hardware-storage-peripherals"
+
+[board]
+ats = "greenhouse"
+board_token = "purestorage"

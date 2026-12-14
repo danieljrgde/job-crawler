@@ -1,0 +1,7 @@
+name = "Quadrature Capital"
+website = "https://www.quadrature.ai/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "quadraturecapital"
