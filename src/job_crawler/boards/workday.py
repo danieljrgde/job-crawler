@@ -8,10 +8,10 @@ from typing import Literal
 
 import aiohttp
 from pydantic import Field
-from tenacity import before_sleep_log, retry, retry_if_exception_type, stop_after_attempt, wait_exponential_jitter
 
 from job_crawler.core.board import Board
 from job_crawler.core.job import Job, Location
+from job_crawler.utils.http import request_json
 
 logger = logging.getLogger(__name__)
 
@@ -26,15 +26,6 @@ _PAGE_SIZE = 20
 
 # Body of a postings request, without the ``offset`` of the page
 _PAGE_QUERY = {"appliedFacets": {}, "limit": _PAGE_SIZE, "searchText": ""}
-
-# Applied to every request to the Workday API
-_retry = retry(
-	retry=retry_if_exception_type((aiohttp.ClientError, TimeoutError)),
-	wait=wait_exponential_jitter(initial=1, max=30),
-	stop=stop_after_attempt(4),
-	before_sleep=before_sleep_log(logger, logging.INFO),
-	reraise=True,
-)
 
 
 # ------------------------------ #
@@ -63,30 +54,28 @@ class Workday(Board):
 		return f"https://{self.tenant}.{self.instance}.myworkdayjobs.com/wday/cxs/{self.tenant}/{self.site}{external_path}"
 
 	async def _fetch_postings(self, session: aiohttp.ClientSession) -> list[dict]:
-		pages = [await self._fetch_json(session, "POST", self._postings_url, json={**_PAGE_QUERY, "offset": 0})]
-		offsets = range(_PAGE_SIZE, pages[0].get("total", 0), _PAGE_SIZE)
-		page_requests = (
-			self._fetch_json(session, "POST", self._postings_url, json={**_PAGE_QUERY, "offset": o}) for o in offsets
-		)
-		pages += await asyncio.gather(*page_requests)
-		paths = [item["externalPath"] for page in pages for item in page.get("jobPostings", []) if "externalPath" in item]
-		posting_requests = (self._fetch_json(session, "GET", self._posting_url(path)) for path in paths)
-		details = await asyncio.gather(*posting_requests, return_exceptions=True)
-		postings: list[dict] = []
-		for path, detail in zip(paths, details, strict=True):
-			if isinstance(detail, BaseException):
-				logger.warning("%s: failed to fetch posting %s: %s", self, path, detail)
-			elif "jobPostingInfo" not in detail:
-				logger.warning("%s: posting %s has no jobPostingInfo.", self, path)
-			else:
-				postings.append(detail["jobPostingInfo"])
-		return postings
+		first = await self._fetch_page(session, 0)
+		offsets = range(_PAGE_SIZE, first.get("total", 0), _PAGE_SIZE)
+		pages = [first, *await asyncio.gather(*(self._fetch_page(session, offset) for offset in offsets))]
+		paths = self._collect_posting_paths(pages)
+		postings = await asyncio.gather(*(self._fetch_posting(session, path) for path in paths))
+		return [posting for posting in postings if posting is not None]
 
-	@_retry
-	async def _fetch_json(self, session: aiohttp.ClientSession, method: str, url: str, **kwargs) -> dict:
-		async with session.request(method, url, **kwargs) as response:
-			response.raise_for_status()
-			return await response.json()
+	async def _fetch_page(self, session: aiohttp.ClientSession, offset: int) -> dict:
+		return await request_json(session, "POST", self._postings_url, json={**_PAGE_QUERY, "offset": offset})
+
+	@staticmethod
+	def _collect_posting_paths(pages: list[dict]) -> list[str]:
+		items = (item for page in pages for item in page.get("jobPostings", []))
+		return list(dict.fromkeys(item["externalPath"] for item in items if "externalPath" in item))
+
+	async def _fetch_posting(self, session: aiohttp.ClientSession, path: str) -> dict | None:
+		try:
+			detail = await request_json(session, "GET", self._posting_url(path))
+		except (aiohttp.ClientError, TimeoutError) as e:
+			logger.warning("%s: failed to fetch posting %s: %s", self, path, e)
+			return None
+		return detail.get("jobPostingInfo")
 
 	def _to_job(self, posting: dict) -> Job:
 		posted_at = posting.get("startDate")

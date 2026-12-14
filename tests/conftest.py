@@ -9,17 +9,11 @@ COMPANIES = list(get_companies().values())
 
 
 @pytest.fixture(scope="session")
-def event_loop():
-	loop = asyncio.new_event_loop()
-	yield loop
-	loop.close()
-
-
-@pytest.fixture(scope="session")
 async def jobs_cache():
-	async with aiohttp.ClientSession() as session:
+	connector = aiohttp.TCPConnector(limit_per_host=10)
+	async with aiohttp.ClientSession(connector=connector) as session:
 		results = await asyncio.gather(
 			*[company.board.fetch_jobs(session) for company in COMPANIES],
 			return_exceptions=True,
 		)
-	return {company.slug: result for company, result in zip(COMPANIES, results, strict=False)}
+	return {company.slug: result for company, result in zip(COMPANIES, results, strict=True)}

@@ -2,6 +2,8 @@ import pytest
 
 from conftest import COMPANIES
 
+pytestmark = pytest.mark.network
+
 
 @pytest.mark.parametrize("company", COMPANIES, ids=lambda c: c.slug)
 async def test_returns_jobs(company, jobs_cache):
