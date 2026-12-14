@@ -7,10 +7,10 @@ from typing import Literal
 
 import aiohttp
 from pydantic import Field
-from tenacity import before_sleep_log, retry, retry_if_exception_type, stop_after_attempt, wait_exponential_jitter
 
 from job_crawler.core.board import Board
 from job_crawler.core.job import Job, Location
+from job_crawler.utils.http import request_json
 
 logger = logging.getLogger(__name__)
 
@@ -22,15 +22,6 @@ logger = logging.getLogger(__name__)
 
 # Maximum page size accepted by the SmartRecruiters API
 _PAGE_SIZE = 100
-
-# Applied to every request to the SmartRecruiters API
-_retry = retry(
-	retry=retry_if_exception_type((aiohttp.ClientError, TimeoutError)),
-	wait=wait_exponential_jitter(initial=1, max=30),
-	stop=stop_after_attempt(4),
-	before_sleep=before_sleep_log(logger, logging.INFO),
-	reraise=True,
-)
 
 
 # ------------------------------ #
@@ -60,28 +51,28 @@ class SmartRecruiters(Board):
 		return f"https://api.smartrecruiters.com/v1/companies/{self.slug}/postings/{posting_id}"
 
 	async def _fetch_postings(self, session: aiohttp.ClientSession) -> list[dict]:
-		pages = [await self._fetch_json(session, self._postings_url, params={"limit": _PAGE_SIZE, "offset": 0})]
-		offsets = range(_PAGE_SIZE, pages[0].get("totalFound", 0), _PAGE_SIZE)
-		page_requests = (
-			self._fetch_json(session, self._postings_url, params={"limit": _PAGE_SIZE, "offset": o}) for o in offsets
-		)
-		pages += await asyncio.gather(*page_requests)
-		ids = [item["id"] for page in pages for item in page.get("content", []) if "id" in item]
-		posting_requests = (self._fetch_json(session, self._posting_url(posting_id)) for posting_id in ids)
-		details = await asyncio.gather(*posting_requests, return_exceptions=True)
-		postings: list[dict] = []
-		for posting_id, detail in zip(ids, details, strict=True):
-			if isinstance(detail, BaseException):
-				logger.warning("%s: failed to fetch posting %s: %s", self, posting_id, detail)
-			else:
-				postings.append(detail)
-		return postings
+		first = await self._fetch_page(session, 0)
+		offsets = range(_PAGE_SIZE, first.get("totalFound", 0), _PAGE_SIZE)
+		pages = [first, *await asyncio.gather(*(self._fetch_page(session, offset) for offset in offsets))]
+		posting_ids = self._collect_posting_ids(pages)
+		postings = await asyncio.gather(*(self._fetch_posting(session, posting_id) for posting_id in posting_ids))
+		return [posting for posting in postings if posting is not None]
 
-	@_retry
-	async def _fetch_json(self, session: aiohttp.ClientSession, url: str, **kwargs) -> dict:
-		async with session.get(url, **kwargs) as response:
-			response.raise_for_status()
-			return await response.json()
+	async def _fetch_page(self, session: aiohttp.ClientSession, offset: int) -> dict:
+		return await request_json(session, "GET", self._postings_url, params={"limit": _PAGE_SIZE, "offset": offset})
+
+	@staticmethod
+	def _collect_posting_ids(pages: list[dict]) -> list[str]:
+		items = (item for page in pages for item in page.get("content", []))
+		return list(dict.fromkeys(item["id"] for item in items if "id" in item))
+
+	async def _fetch_posting(self, session: aiohttp.ClientSession, posting_id: str) -> dict | None:
+		try:
+			posting = await request_json(session, "GET", self._posting_url(posting_id))
+		except (aiohttp.ClientError, TimeoutError) as e:
+			logger.warning("%s: failed to fetch posting %s: %s", self, posting_id, e)
+			return None
+		return posting
 
 	def _to_job(self, posting: dict) -> Job:
 		department = posting.get("department") or posting.get("function") or {}

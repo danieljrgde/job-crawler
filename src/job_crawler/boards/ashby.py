@@ -1,33 +1,14 @@
 """Ashby job board."""
 
-import logging
 from datetime import UTC, datetime
 from typing import Literal
 
 import aiohttp
 from pydantic import Field
-from tenacity import before_sleep_log, retry, retry_if_exception_type, stop_after_attempt, wait_exponential_jitter
 
 from job_crawler.core.board import Board
 from job_crawler.core.job import Job, Location
-
-logger = logging.getLogger(__name__)
-
-
-# ------------------------------ #
-# --- CONSTANTS ---------------- #
-# ------------------------------ #
-
-
-# Applied to every request to the Ashby API
-_retry = retry(
-	retry=retry_if_exception_type((aiohttp.ClientError, TimeoutError)),
-	wait=wait_exponential_jitter(initial=1, max=30),
-	stop=stop_after_attempt(4),
-	before_sleep=before_sleep_log(logger, logging.INFO),
-	reraise=True,
-)
-
+from job_crawler.utils.http import request_json
 
 # ------------------------------ #
 # --- ASHBY -------------------- #
@@ -49,11 +30,8 @@ class Ashby(Board):
 	def _postings_url(self) -> str:
 		return f"https://api.ashbyhq.com/posting-api/job-board/{self.slug}"
 
-	@_retry
 	async def _fetch_postings(self, session: aiohttp.ClientSession) -> list[dict]:
-		async with session.get(self._postings_url) as response:
-			response.raise_for_status()
-			data = await response.json()
+		data = await request_json(session, "GET", self._postings_url)
 		return data.get("jobs", [])
 
 	def _to_job(self, posting: dict) -> Job:

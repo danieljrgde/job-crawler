@@ -37,7 +37,8 @@ jobs = asyncio.run(crawl([companies["adyen"], companies["stripe"]]))
 ## Running tests
 
 ```bash
-pytest tests/
+pytest tests/             # offline tests only
+pytest tests/ -m network  # live tests against every company's board
 ```
 
 ## Contributing
