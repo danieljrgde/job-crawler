@@ -1,0 +1,7 @@
+name = "Verition Fund Management"
+website = "https://www.verition.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "veritiongroupllc"

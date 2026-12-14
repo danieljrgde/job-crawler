@@ -1,0 +1,7 @@
+name = "The Athletic"
+website = "https://www.theathletic.com/"
+gics = "publishing"
+
+[board]
+ats = "lever"
+slug = "theathletic"

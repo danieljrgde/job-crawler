@@ -1,0 +1,7 @@
+name = "Voleon Group"
+website = "https://www.voleon.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "ashby"
+slug = "voleon"

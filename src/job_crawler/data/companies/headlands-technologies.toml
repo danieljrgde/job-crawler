@@ -1,0 +1,7 @@
+name = "Headlands Technologies"
+website = "https://www.headlandstech.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "headlandstechnologiesllc"

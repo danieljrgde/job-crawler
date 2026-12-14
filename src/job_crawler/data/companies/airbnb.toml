@@ -1,0 +1,7 @@
+name = "Airbnb"
+website = "https://www.airbnb.com/"
+gics = "hotels-resorts-cruise-lines"
+
+[board]
+ats = "greenhouse"
+board_token = "airbnb"

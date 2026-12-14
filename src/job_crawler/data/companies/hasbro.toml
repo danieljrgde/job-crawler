@@ -1,0 +1,7 @@
+name = "Hasbro"
+website = "https://www.hasbro.com/"
+gics = "leisure-products"
+
+[board]
+ats = "greenhouse"
+board_token = "hasbro"

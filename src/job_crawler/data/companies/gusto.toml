@@ -1,0 +1,7 @@
+name = "Gusto"
+website = "https://www.gusto.com/"
+gics = "application-software"
+
+[board]
+ats = "greenhouse"
+board_token = "gusto"

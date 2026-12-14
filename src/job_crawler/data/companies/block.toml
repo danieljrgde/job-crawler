@@ -1,0 +1,7 @@
+name = "Block"
+website = "https://www.block.xyz/"
+gics = "transaction-payment-processing-services"
+
+[board]
+ats = "greenhouse"
+board_token = "block"

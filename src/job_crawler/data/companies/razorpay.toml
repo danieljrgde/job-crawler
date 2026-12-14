@@ -1,0 +1,7 @@
+name = "Razorpay"
+website = "https://www.razorpay.com/"
+gics = "transaction-payment-processing-services"
+
+[board]
+ats = "greenhouse"
+board_token = "razorpaysoftwareprivatelimited"

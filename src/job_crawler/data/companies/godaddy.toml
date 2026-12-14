@@ -1,0 +1,7 @@
+name = "GoDaddy"
+website = "https://www.godaddy.com/"
+gics = "internet-services-infrastructure"
+
+[board]
+ats = "greenhouse"
+board_token = "godaddy"

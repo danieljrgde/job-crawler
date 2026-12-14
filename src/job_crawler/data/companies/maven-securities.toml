@@ -1,0 +1,7 @@
+name = "Maven Securities"
+website = "https://www.mavensecurities.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "mavensecuritiesholdingltd"

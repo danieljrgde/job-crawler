@@ -1,0 +1,7 @@
+name = "Domino's"
+website = "https://www.dominos.com/"
+gics = "restaurants"
+
+[board]
+ats = "smartrecruiters"
+slug = "Dominos"

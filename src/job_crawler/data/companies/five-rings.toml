@@ -1,0 +1,7 @@
+name = "Five Rings"
+website = "https://www.fiverings.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "fiveringsllc"

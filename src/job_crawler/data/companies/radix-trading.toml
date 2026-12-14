@@ -1,0 +1,7 @@
+name = "Radix Trading"
+website = "https://www.radixtrading.co/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "radixexperienced"

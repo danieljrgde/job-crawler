@@ -1,0 +1,7 @@
+name = "Take-Two Interactive"
+website = "https://www.take2games.com/"
+gics = "interactive-home-entertainment"
+
+[board]
+ats = "greenhouse"
+board_token = "taketwo"

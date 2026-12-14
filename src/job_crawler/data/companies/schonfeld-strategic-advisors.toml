@@ -1,0 +1,7 @@
+name = "Schonfeld Strategic Advisors"
+website = "https://www.schonfeld.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "schonfeld"

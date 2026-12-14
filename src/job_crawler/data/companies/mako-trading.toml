@@ -1,0 +1,7 @@
+name = "Mako Trading"
+website = "https://www.mako.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "mako"

@@ -1,0 +1,7 @@
+name = "Verisign"
+website = "https://www.verisign.com/"
+gics = "internet-services-infrastructure"
+
+[board]
+ats = "greenhouse"
+board_token = "verisign"

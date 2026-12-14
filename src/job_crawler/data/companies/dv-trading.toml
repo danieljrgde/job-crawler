@@ -1,0 +1,7 @@
+name = "DV Trading"
+website = "https://www.dvtrading.co/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "dvtrading"

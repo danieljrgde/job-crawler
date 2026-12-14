@@ -1,0 +1,7 @@
+name = "Wabtec"
+website = "https://www.wabteccorp.com/"
+gics = "construction-machinery-heavy-transportation-equipment"
+
+[board]
+ats = "smartrecruiters"
+slug = "Wabtec"

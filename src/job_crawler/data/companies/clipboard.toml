@@ -1,0 +1,7 @@
+name = "Clipboard"
+website = "https://www.clipboardhealth.com/"
+gics = "human-resource-employment-services"
+
+[board]
+ats = "ashby"
+slug = "clipboard"

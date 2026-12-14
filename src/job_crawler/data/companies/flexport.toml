@@ -1,0 +1,7 @@
+name = "Flexport"
+website = "https://www.flexport.com/"
+gics = "air-freight-logistics"
+
+[board]
+ats = "greenhouse"
+board_token = "flexport"

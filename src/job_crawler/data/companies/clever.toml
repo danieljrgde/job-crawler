@@ -1,0 +1,7 @@
+name = "Clever"
+website = "https://www.clever.com/"
+gics = "application-software"
+
+[board]
+ats = "greenhouse"
+board_token = "clever"

@@ -1,0 +1,7 @@
+name = "Checkr"
+website = "https://www.checkr.com/"
+gics = "human-resource-employment-services"
+
+[board]
+ats = "greenhouse"
+board_token = "checkr"

@@ -1,0 +1,7 @@
+name = "Belvedere Trading"
+website = "https://www.belvederetrading.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "lever"
+slug = "belvederetrading"

@@ -1,0 +1,7 @@
+name = "Veolia"
+website = "https://www.veolia.com/"
+gics = "multi-utilities"
+
+[board]
+ats = "smartrecruiters"
+slug = "VeoliaEnvironnementSA"

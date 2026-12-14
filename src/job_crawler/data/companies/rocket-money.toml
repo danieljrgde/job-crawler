@@ -1,0 +1,7 @@
+name = "Rocket Money"
+website = "https://www.rocketmoney.com/"
+gics = "consumer-finance"
+
+[board]
+ats = "greenhouse"
+board_token = "truebill"

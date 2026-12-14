@@ -1,0 +1,7 @@
+name = "Wave"
+website = "https://www.waveapps.com/"
+gics = "application-software"
+
+[board]
+ats = "greenhouse"
+board_token = "wavemm1"

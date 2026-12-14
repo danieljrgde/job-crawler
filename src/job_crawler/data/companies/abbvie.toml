@@ -1,0 +1,7 @@
+name = "AbbVie"
+website = "https://www.abbvie.com/"
+gics = "biotechnology"
+
+[board]
+ats = "smartrecruiters"
+slug = "AbbVie"

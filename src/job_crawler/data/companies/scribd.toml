@@ -1,0 +1,7 @@
+name = "Scribd"
+website = "https://www.scribd.com/"
+gics = "interactive-media-services"
+
+[board]
+ats = "ashby"
+slug = "ScribdInc"

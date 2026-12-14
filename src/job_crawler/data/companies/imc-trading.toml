@@ -1,0 +1,7 @@
+name = "IMC Trading"
+website = "https://www.imc.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "imc"

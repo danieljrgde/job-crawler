@@ -1,0 +1,7 @@
+name = "EquipmentShare"
+website = "https://www.equipmentshare.com/"
+gics = "trading-companies-distributors"
+
+[board]
+ats = "greenhouse"
+board_token = "equipmentsharecom"

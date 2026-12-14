@@ -1,0 +1,7 @@
+name = "SharkNinja"
+website = "https://www.sharkninja.com/"
+gics = "household-appliances"
+
+[board]
+ats = "greenhouse"
+board_token = "sharkninjaoperatingllc"

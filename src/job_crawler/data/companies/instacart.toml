@@ -1,0 +1,7 @@
+name = "Instacart"
+website = "https://www.instacart.com/"
+gics = "consumer-staples-merchandise-retail"
+
+[board]
+ats = "greenhouse"
+board_token = "instacart"

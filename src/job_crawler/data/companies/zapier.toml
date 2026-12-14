@@ -1,0 +1,7 @@
+name = "Zapier"
+website = "https://www.zapier.com/"
+gics = "application-software"
+
+[board]
+ats = "ashby"
+slug = "zapier"

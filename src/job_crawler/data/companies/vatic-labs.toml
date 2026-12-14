@@ -1,0 +1,7 @@
+name = "Vatic Labs"
+website = "https://www.vaticlabs.com/"
+gics = "investment-banking-brokerage"
+
+[board]
+ats = "greenhouse"
+board_token = "vaticlabs"

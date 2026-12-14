@@ -1,0 +1,7 @@
+name = "Carvana"
+website = "https://www.carvana.com/"
+gics = "automotive-retail"
+
+[board]
+ats = "greenhouse"
+board_token = "carvana"

@@ -1,0 +1,7 @@
+name = "Fivetran"
+website = "https://www.fivetran.com/"
+gics = "systems-software"
+
+[board]
+ats = "greenhouse"
+board_token = "fivetran"

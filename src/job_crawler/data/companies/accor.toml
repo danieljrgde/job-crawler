@@ -1,0 +1,7 @@
+name = "Accor"
+website = "https://group.accor.com/"
+gics = "hotels-resorts-cruise-lines"
+
+[board]
+ats = "smartrecruiters"
+slug = "AccorHotel"

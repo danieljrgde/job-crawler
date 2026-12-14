@@ -1,0 +1,7 @@
+name = "Twitch"
+website = "https://www.twitch.tv/"
+gics = "interactive-media-services"
+
+[board]
+ats = "greenhouse"
+board_token = "twitch"

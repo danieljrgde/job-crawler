@@ -1,0 +1,7 @@
+name = "Public Storage"
+website = "https://www.publicstorage.com/"
+gics = "self-storage-reits"
+
+[board]
+ats = "smartrecruiters"
+slug = "publicstorage"

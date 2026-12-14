@@ -1,0 +1,7 @@
+name = "GitLab"
+website = "https://www.gitlab.com/"
+gics = "systems-software"
+
+[board]
+ats = "greenhouse"
+board_token = "gitlab"

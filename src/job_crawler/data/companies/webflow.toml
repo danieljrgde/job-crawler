@@ -1,0 +1,7 @@
+name = "Webflow"
+website = "https://www.webflow.com/"
+gics = "application-software"
+
+[board]
+ats = "ashby"
+slug = "webflow"

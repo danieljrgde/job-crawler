@@ -1,0 +1,7 @@
+name = "Bridgewater Associates"
+website = "https://www.bridgewater.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "bridgewater89"

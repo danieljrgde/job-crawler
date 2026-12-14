@@ -1,0 +1,7 @@
+name = "Go1"
+website = "https://www.go1.com/"
+gics = "education-services"
+
+[board]
+ats = "greenhouse"
+board_token = "go1au"

@@ -1,0 +1,7 @@
+name = "Qube Research & Technologies"
+website = "http://qube-rt.com/"
+gics = "asset-management-custody-banks"
+
+[board]
+ats = "greenhouse"
+board_token = "quberesearchandtechnologies"
